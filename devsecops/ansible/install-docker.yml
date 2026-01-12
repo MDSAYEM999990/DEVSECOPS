@@ -1,0 +1,6 @@
+- hosts: all
+  become: yes
+  tasks:
+    - apt:
+        name: docker.io
+        state: present
